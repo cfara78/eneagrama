@@ -1,0 +1,23 @@
+{
+  "name": "eneagrama-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "questions": "node scripts/build-questions.mjs",
+    "check": "node scripts/check.mjs",
+    "test:gas": "node scripts/test-gas.mjs",
+    "mock:gas": "node scripts/mock-gas.mjs",
+    "e2e": "node scripts/e2e.mjs",
+    "e2e:send": "node scripts/e2e-send.mjs",
+    "shots": "node scripts/shots.mjs",
+    "test": "npm run check && npm run test:gas"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.3.0",
+    "vite": "^7.0.0"
+  }
+}

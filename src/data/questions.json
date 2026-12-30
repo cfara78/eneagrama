@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "E1-01",
+    "essence": 1,
+    "order": 1,
+    "text": "Trato de hacer las cosas lo mejor posible y eso termina restándole espacio a mi tiempo libre o a mi descanso"
+  },
+  {
+    "id": "E1-02",
+    "essence": 1,
+    "order": 2,
+    "text": "Percibo de inmediato cuando algo no está en su lugar"
+  },
+  {
+    "id": "E1-03",
+    "essence": 1,
+    "order": 3,
+    "text": "Por momentos, mi propia autoexigencia me impide relajarme y disfrutar sin sentir que debería estar haciendo algo más"
+  },
+  {
+    "id": "E1-04",
+    "essence": 1,
+    "order": 4,
+    "text": "Me molesta mucho la impuntualidad, me parece una falta de respeto"
+  },
+  {
+    "id": "E1-05",
+    "essence": 1,
+    "order": 5,
+    "text": "Me frustra profundamente cuando las cosas no salen tan bien como las había previsto"
+  },
+  {
+    "id": "E1-06",
+    "essence": 1,
+    "order": 6,
+    "text": "Me molesta que usen mis cosas sin permiso y, sobre todo, que las dejen fuera de su sitio o desordenadas"
+  },
+  {
+    "id": "E1-07",
+    "essence": 1,
+    "order": 7,
+    "text": "Considero que la libertad debe usarse siempre con responsabilidad"
+  },
+  {
+    "id": "E1-08",
+    "essence": 1,
+    "order": 8,
+    "text": "Tiendo a notar y ocuparme más que los demás de la limpieza y el orden del entorno"
+  },
+  {
+    "id": "E1-09",
+    "essence": 1,
+    "order": 9,
+    "text": "A veces me dicen que me veo como una persona seria, estructurada y exigente"
+  },
+  {
+    "id": "E1-10",
+    "essence": 1,
+    "order": 10,
+    "text": "Muchas veces asumo la responsabilidad de las cosas porque pienso que los otros no las hacen tan bien como corresponde"
+  },
+  {
+    "id": "E1-11",
+    "essence": 1,
+    "order": 11,
+    "text": "Suelo ser exigente conmigo mismo y con los demás, porque identifico con rapidez los errores y lo que se puede mejorar"
+  },
+  {
+    "id": "E1-12",
+    "essence": 1,
+    "order": 12,
+    "text": "En el colegio solía ser un buen alumno, y eso me generaba satisfacción"
+  },
+  {
+    "id": "E1-13",
+    "essence": 1,
+    "order": 13,
+    "text": "Me defino como una persona correcta, ética y honesta"
+  },
+  {
+    "id": "E1-14",
+    "essence": 1,
+    "order": 14,
+    "text": "Suelo sentirme preocupado, porque aspiro a que todo sea lo más perfecto posible"
+  },
+  {
+    "id": "E1-15",
+    "essence": 1,
+    "order": 15,
+    "text": "Cuidar los detalles y mantener el control me permite asegurarme de que las cosas salgan como deben salir"
+  },
+  {
+    "id": "E1-16",
+    "essence": 1,
+    "order": 16,
+    "text": "En general me valoran porque resuelvo los problemas prácticos con criterio y eficacia"
+  },
+  {
+    "id": "E1-17",
+    "essence": 1,
+    "order": 17,
+    "text": "Me importa mucho la prolijidad, el detalle y que el resultado final esté impecable"
+  },
+  {
+    "id": "E1-18",
+    "essence": 1,
+    "order": 18,
+    "text": "No me gusta improvisar, ya que puede ser desprolijo e irresponsable"
+  },
+  {
+    "id": "E1-19",
+    "essence": 1,
+    "order": 19,
+    "text": "Me gusta guiar a los demás para que mejoren, se superen y logren sus objetivos"
+  },
+  {
+    "id": "E1-20",
+    "essence": 1,
+    "order": 20,
+    "text": "Me parece importante conservar las buenas costumbres, los valores familiares y la buena educación"
+  },
+  {
+    "id": "E1-21",
+    "essence": 1,
+    "order": 21,
+    "text": "Procuro ser preciso, metódico y disciplinado para evitar cometer errores"
+  },
+  {
+    "id": "E1-22",
+    "essence": 1,
+    "order": 22,
+    "text": "Creo que el dinero se debe cuidar y administrar con orden y responsabilidad"
+  },
+  {
+    "id": "E1-23",
+    "essence": 1,
+    "order": 23,
+    "text": "Me incomodan los errores ajenos y siento el impulso de marcárselos para que se corrijan"
+  },
+  {
+    "id": "E1-24",
+    "essence": 1,
+    "order": 24,
+    "text": "Me cuesta desconectarme y relajarme; casi siempre encuentro algo para hacer o mejorar"
+  },
+  {
+    "id": "E1-25",
+    "essence": 1,
+    "order": 25,
+    "text": "Rara vez me equivoco, suelo guiarme por el sentido común y la lógica"
+  },
+  {
+    "id": "E1-26",
+    "essence": 1,
+    "order": 26,
+    "text": "Normalmente me tomo mi trabajo con mucha seriedad y cumplo siempre con aquello a lo que me comprometo"
+  },
+  {
+    "id": "E1-27",
+    "essence": 1,
+    "order": 27,
+    "text": "Puedo alcanzar los objetivos que me propongo siempre y cuando estén bien organizados y bajo mi control"
+  },
+  {
+    "id": "E1-28",
+    "essence": 1,
+    "order": 28,
+    "text": "Me considero una persona responsable, trabajadora y disciplinada"
+  },
+  {
+    "id": "E1-29",
+    "essence": 1,
+    "order": 29,
+    "text": "Cuando siento enojo, trato de que los demás no lo noten, porque no me parece correcto perder la compostura"
+  },
+  {
+    "id": "E1-30",
+    "essence": 1,
+    "order": 30,
+    "text": "Procuro siempre actuar desde la razón, la honestidad y la responsabilidad"
+  },
+  {
+    "id": "E2-01",
+    "essence": 2,
+    "order": 1,
+    "text": "En mis relaciones por lo general suelo ser quien da más"
+  },
+  {
+    "id": "E2-02",
+    "essence": 2,
+    "order": 2,
+    "text": "Me cuesta poner límites a tiempo y decir que no, sobre todo si temo decepcionar o herir al otro"
+  },
+  {
+    "id": "E2-03",
+    "essence": 2,
+    "order": 3,
+    "text": "Me relaciono con facilidad con los demás, soy cálido y amistoso, y suelo entrar en confianza rápidamente"
+  },
+  {
+    "id": "E2-04",
+    "essence": 2,
+    "order": 4,
+    "text": "Muchas personas me dicen que soy tan servicial y bueno que los otros podrían aprovecharse de mí"
+  },
+  {
+    "id": "E2-05",
+    "essence": 2,
+    "order": 5,
+    "text": "Suelo dedicar gran parte de mi tiempo para compartir con otros"
+  },
+  {
+    "id": "E2-06",
+    "essence": 2,
+    "order": 6,
+    "text": "Habitualmente priorizo las necesidades de los demás por encima de las mías"
+  },
+  {
+    "id": "E2-07",
+    "essence": 2,
+    "order": 7,
+    "text": "Suelo estar muy atento a las necesidades de los demás y percibo lo que necesitan incluso antes de que me lo pidan"
+  },
+  {
+    "id": "E2-08",
+    "essence": 2,
+    "order": 8,
+    "text": "Me ocupo del bienestar de los demás y soy capaz de hacer grandes sacrificios por quienes amo"
+  },
+  {
+    "id": "E2-09",
+    "essence": 2,
+    "order": 9,
+    "text": "Las buenas relaciones significan mucho para mí y hago lo posible por construirlas, mantenerlas y cuidarlas"
+  },
+  {
+    "id": "E2-10",
+    "essence": 2,
+    "order": 10,
+    "text": "Intuyo fácilmente lo que los demás necesitan y enseguida me pongo a disposición"
+  },
+  {
+    "id": "E2-11",
+    "essence": 2,
+    "order": 11,
+    "text": "A veces me dicen que puedo resultar posesivo o demandante"
+  },
+  {
+    "id": "E2-12",
+    "essence": 2,
+    "order": 12,
+    "text": "Me atraen las actividades solidarias y comunitarias; cuando puedo, colaboro con mi tiempo, mi presencia o ayuda material"
+  },
+  {
+    "id": "E2-13",
+    "essence": 2,
+    "order": 13,
+    "text": "Me resulta difícil pedir ayuda cuando lo necesito, porque prefiero ser quien da"
+  },
+  {
+    "id": "E2-14",
+    "essence": 2,
+    "order": 14,
+    "text": "Tiendo a ser sumamente generoso con lo que tengo y con mi afecto"
+  },
+  {
+    "id": "E2-15",
+    "essence": 2,
+    "order": 15,
+    "text": "Aprovecho las oportunidades especiales para demostrar mi cariño con detalles o regalos y me alegra mucho recibir agradecimientos"
+  },
+  {
+    "id": "E2-16",
+    "essence": 2,
+    "order": 16,
+    "text": "Disfruto halagando a los demás, me gusta hacer que los otros se sientan importantes y queridos"
+  },
+  {
+    "id": "E2-17",
+    "essence": 2,
+    "order": 17,
+    "text": "Sin darme cuenta, a veces genero dependencias de los demás hacia mí y eso termina desgastándome"
+  },
+  {
+    "id": "E2-18",
+    "essence": 2,
+    "order": 18,
+    "text": "Capto con facilidad los sentimientos y el estado de ánimo de los demás"
+  },
+  {
+    "id": "E2-19",
+    "essence": 2,
+    "order": 19,
+    "text": "Cuanto más ayudo a los demás, más querido me siento, y me llena de alegría cuando valoran y agradecen lo que hago"
+  },
+  {
+    "id": "E2-20",
+    "essence": 2,
+    "order": 20,
+    "text": "No me gusta sentirme solo ni pasar mucho tiempo en soledad"
+  },
+  {
+    "id": "E2-21",
+    "essence": 2,
+    "order": 21,
+    "text": "A veces pienso que las personas deberían valorar más lo que hago por ellas"
+  },
+  {
+    "id": "E2-22",
+    "essence": 2,
+    "order": 22,
+    "text": "Me duele profundamente cuando siento que me dejan de lado o no me tienen en cuenta"
+  },
+  {
+    "id": "E2-23",
+    "essence": 2,
+    "order": 23,
+    "text": "Me conmueve ver un animal abandonado y lastimado en la calle y siento el impulso de ayudarlo"
+  },
+  {
+    "id": "E2-24",
+    "essence": 2,
+    "order": 24,
+    "text": "Reconozco que me gusta mucho ayudar y sentir que los demás me buscan porque les soy útil"
+  },
+  {
+    "id": "E2-25",
+    "essence": 2,
+    "order": 25,
+    "text": "Me veo como una persona atenta, considerada y generosa"
+  },
+  {
+    "id": "E2-26",
+    "essence": 2,
+    "order": 26,
+    "text": "Me considero una persona cariñosa, empática, servicial y solidaria"
+  },
+  {
+    "id": "E2-27",
+    "essence": 2,
+    "order": 27,
+    "text": "Me gustaría que los demás se preocuparan por mí de la misma manera en que yo me preocupo por ellos"
+  },
+  {
+    "id": "E2-28",
+    "essence": 2,
+    "order": 28,
+    "text": "Suelo llegar a agotarme por estar pendiente de los demás, pero sigo ahí porque siento que me necesitan"
+  },
+  {
+    "id": "E2-29",
+    "essence": 2,
+    "order": 29,
+    "text": "Me identifico con la vocación de servicio"
+  },
+  {
+    "id": "E2-30",
+    "essence": 2,
+    "order": 30,
+    "text": "Es habitual que las personas se acerquen a pedirme que las escuche o las aconseje"
+  },
+  {
+    "id": "E3-01",
+    "essence": 3,
+    "order": 1,
+    "text": "Me gustan los desafíos y no me incomoda arriesgarme cuando veo una buena oportunidad de avanzar"
+  },
+  {
+    "id": "E3-02",
+    "essence": 3,
+    "order": 2,
+    "text": "A menudo quisiera tener más tiempo para hacer más cosas y ser más productivo"
+  },
+  {
+    "id": "E3-03",
+    "essence": 3,
+    "order": 3,
+    "text": "El trabajo y lo que hago ocupan un lugar tan central en mí que con frecuencia me presento desde mi rol profesional o laboral"
+  },
+  {
+    "id": "E3-04",
+    "essence": 3,
+    "order": 4,
+    "text": "Suelo impulsar y movilizar a los demás para que se activen y alcancen sus metas"
+  },
+  {
+    "id": "E3-05",
+    "essence": 3,
+    "order": 5,
+    "text": "Me han dicho que a veces puedo parecer vanidoso, pero creo que es sano tener mi autoestima firme"
+  },
+  {
+    "id": "E3-06",
+    "essence": 3,
+    "order": 6,
+    "text": "Suelen reconocerme como alguien que cumple y logra casi todo lo que se propone"
+  },
+  {
+    "id": "E3-07",
+    "essence": 3,
+    "order": 7,
+    "text": "Soy proactivo y dinámico por naturaleza; me atrae la acción, los deportes y estar en movimiento"
+  },
+  {
+    "id": "E3-08",
+    "essence": 3,
+    "order": 8,
+    "text": "La palabra eficiencia es importante para mí: busco lograr buenos resultados en el menor tiempo posible"
+  },
+  {
+    "id": "E3-09",
+    "essence": 3,
+    "order": 9,
+    "text": "Alcanzar lo que me propongo es tan importante que, si hace falta, a veces prefiero sortear ciertas normas o límites"
+  },
+  {
+    "id": "E3-10",
+    "essence": 3,
+    "order": 10,
+    "text": "Me identifico mucho con los logros y admiro a las personas resolutivas que alcanzan sus metas"
+  },
+  {
+    "id": "E3-11",
+    "essence": 3,
+    "order": 11,
+    "text": "Reconozco que soy una persona competitiva y que me gusta ganar"
+  },
+  {
+    "id": "E3-12",
+    "essence": 3,
+    "order": 12,
+    "text": "Me veo como una persona decidida, segura de mí misma, emprendedora y con grandes motivaciones"
+  },
+  {
+    "id": "E3-13",
+    "essence": 3,
+    "order": 13,
+    "text": "Cuando defino un objetivo, enfoco toda mi atención y mi energía en alcanzarlo"
+  },
+  {
+    "id": "E3-14",
+    "essence": 3,
+    "order": 14,
+    "text": "Para mí el dinero es importante, hay que moverlo, invertirlo y multiplicarlo"
+  },
+  {
+    "id": "E3-15",
+    "essence": 3,
+    "order": 15,
+    "text": "Es importante tener una buena imagen; para mí la primera impresión es la que cuenta"
+  },
+  {
+    "id": "E3-16",
+    "essence": 3,
+    "order": 16,
+    "text": "Soy una persona inquieta, tomo decisiones de manera rápida y a veces sin consultar"
+  },
+  {
+    "id": "E3-17",
+    "essence": 3,
+    "order": 17,
+    "text": "Creo que todos deberían tener metas claras y motivaciones fuertes para crecer y vivir mejor"
+  },
+  {
+    "id": "E3-18",
+    "essence": 3,
+    "order": 18,
+    "text": "Suelen reconocerme por mi capacidad de acción, mi dinamismo y mi ambición"
+  },
+  {
+    "id": "E3-19",
+    "essence": 3,
+    "order": 19,
+    "text": "Me hace bien cumplir las metas que me propongo y suelo ser eficiente para lograrlo"
+  },
+  {
+    "id": "E3-20",
+    "essence": 3,
+    "order": 20,
+    "text": "Tengo facilidad para motivar a los demás a que logren sus objetivos y me gusta impulsarlos"
+  },
+  {
+    "id": "E3-21",
+    "essence": 3,
+    "order": 21,
+    "text": "Me gusta destacarme por mis logros y también me alegra que me los reconozcan"
+  },
+  {
+    "id": "E3-22",
+    "essence": 3,
+    "order": 22,
+    "text": "Estoy tan enfocado en mis metas y objetivos que a veces me cuesta frenar para compartir con los demás"
+  },
+  {
+    "id": "E3-23",
+    "essence": 3,
+    "order": 23,
+    "text": "Me cuesta expresar abiertamente mis sentimientos, me hace sentir vulnerable o débil"
+  },
+  {
+    "id": "E3-24",
+    "essence": 3,
+    "order": 24,
+    "text": "Ajusto mi actitud según el lugar o la gente para lograr lo que quiero"
+  },
+  {
+    "id": "E3-25",
+    "essence": 3,
+    "order": 25,
+    "text": "Me gusta tener un rol protagónico y me alegra cuando puedo ser ejemplo de éxito para otros"
+  },
+  {
+    "id": "E3-26",
+    "essence": 3,
+    "order": 26,
+    "text": "Sentirme exitoso es muy importante para mí; procuro evitar el fracaso a toda costa"
+  },
+  {
+    "id": "E3-27",
+    "essence": 3,
+    "order": 27,
+    "text": "Muchas veces intento resolver las cosas por mí mismo porque no me gusta depender de otros ni pedir ayuda"
+  },
+  {
+    "id": "E3-28",
+    "essence": 3,
+    "order": 28,
+    "text": "Suelo detectar oportunidades de negocio o de crecimiento con facilidad"
+  },
+  {
+    "id": "E3-29",
+    "essence": 3,
+    "order": 29,
+    "text": "Algunos piensan que soy ambicioso o pretencioso, pero para mí siempre se puede ir por más"
+  },
+  {
+    "id": "E3-30",
+    "essence": 3,
+    "order": 30,
+    "text": "Sé cómo adaptarme para caer bien a distintos tipos de personas"
+  },
+  {
+    "id": "E4-01",
+    "essence": 4,
+    "order": 1,
+    "text": "Me siento profundamente conectado con la belleza de la vida, el arte y la naturaleza"
+  },
+  {
+    "id": "E4-02",
+    "essence": 4,
+    "order": 2,
+    "text": "Considero que mi cuerpo es algo íntimo y sagrado para mí"
+  },
+  {
+    "id": "E4-03",
+    "essence": 4,
+    "order": 3,
+    "text": "Me han dicho que me ven como una persona misteriosa o enigmática, y hay algo de eso que me gusta de mí"
+  },
+  {
+    "id": "E4-04",
+    "essence": 4,
+    "order": 4,
+    "text": "Me atrae lo espiritual y suelo conectarme con gran intensidad con la vida en general"
+  },
+  {
+    "id": "E4-05",
+    "essence": 4,
+    "order": 5,
+    "text": "Necesito sentir que me aceptan y me quieren tal como soy"
+  },
+  {
+    "id": "E4-06",
+    "essence": 4,
+    "order": 6,
+    "text": "Mis altibajos emocionales a veces son difíciles de manejar o de regular"
+  },
+  {
+    "id": "E4-07",
+    "essence": 4,
+    "order": 7,
+    "text": "Suelen decirme que tiendo a la nostalgia o la melancolía ante ciertas circunstancias de la vida"
+  },
+  {
+    "id": "E4-08",
+    "essence": 4,
+    "order": 8,
+    "text": "Me siento una persona sensible, emocional y profunda"
+  },
+  {
+    "id": "E4-09",
+    "essence": 4,
+    "order": 9,
+    "text": "Me gusta expresar y compartir mi sensibilidad o creatividad con los demás"
+  },
+  {
+    "id": "E4-10",
+    "essence": 4,
+    "order": 10,
+    "text": "Me gusta poner mi impronta personal en casi todo lo que hago"
+  },
+  {
+    "id": "E4-11",
+    "essence": 4,
+    "order": 11,
+    "text": "Cuando algo se pone difícil, tiendo a desanimarme y abandono"
+  },
+  {
+    "id": "E4-12",
+    "essence": 4,
+    "order": 12,
+    "text": "Me siento bien cuando me reconocen por quien realmente soy, ya que me considero muy auténtico"
+  },
+  {
+    "id": "E4-13",
+    "essence": 4,
+    "order": 13,
+    "text": "Generalmente siento que los demás no me comprenden"
+  },
+  {
+    "id": "E4-14",
+    "essence": 4,
+    "order": 14,
+    "text": "Me considero una persona original y auténtica"
+  },
+  {
+    "id": "E4-15",
+    "essence": 4,
+    "order": 15,
+    "text": "Suelo inclinarme hacia lo creativo y lo novedoso; la rutina me pesa o me aburre fácilmente"
+  },
+  {
+    "id": "E4-16",
+    "essence": 4,
+    "order": 16,
+    "text": "Me percibo como una persona intuitiva y sensible"
+  },
+  {
+    "id": "E4-17",
+    "essence": 4,
+    "order": 17,
+    "text": "Suelo ser una persona creativa, original y soñadora"
+  },
+  {
+    "id": "E4-18",
+    "essence": 4,
+    "order": 18,
+    "text": "Muchas veces siento una especie de vacío o falta que no sé bien con qué llenar"
+  },
+  {
+    "id": "E4-19",
+    "essence": 4,
+    "order": 19,
+    "text": "Mirar hacia adentro ha sido esencial para mí; procuro ser fiel a lo que siento y necesito emocionalmente"
+  },
+  {
+    "id": "E4-20",
+    "essence": 4,
+    "order": 20,
+    "text": "A veces suelo sentirme solo, incluso cuando estoy acompañado o con otras personas"
+  },
+  {
+    "id": "E4-21",
+    "essence": 4,
+    "order": 21,
+    "text": "Suelo compararme frecuentemente con los demás, a menudo sintiendo que a mí me falta algo que otros tienen"
+  },
+  {
+    "id": "E4-22",
+    "essence": 4,
+    "order": 22,
+    "text": "Para mí el dinero es un medio para vivir lo que amo; me gusta destinarlo a mis sueños y a lo que me inspira"
+  },
+  {
+    "id": "E4-23",
+    "essence": 4,
+    "order": 23,
+    "text": "Cuando atravieso momentos emocionales difíciles, puedo caer en un bajón muy profundo"
+  },
+  {
+    "id": "E4-24",
+    "essence": 4,
+    "order": 24,
+    "text": "Valoro muchísimo la libertad interior y de expresión"
+  },
+  {
+    "id": "E4-25",
+    "essence": 4,
+    "order": 25,
+    "text": "Suelen decirme que puedo ser algo dramático o exagerado con mis emociones"
+  },
+  {
+    "id": "E4-26",
+    "essence": 4,
+    "order": 26,
+    "text": "Me atraen las relaciones de pareja intensas y profundas, donde haya entrega real"
+  },
+  {
+    "id": "E4-27",
+    "essence": 4,
+    "order": 27,
+    "text": "A menudo tiendo a apartarme de las reglas o expectativas porque quiero dejar mi huella personal en lo que hago"
+  },
+  {
+    "id": "E4-28",
+    "essence": 4,
+    "order": 28,
+    "text": "A veces me siento distinto o aparte del resto de la gente"
+  },
+  {
+    "id": "E4-29",
+    "essence": 4,
+    "order": 29,
+    "text": "A veces me encierro en lo que siento y eso afecta mis vínculos"
+  },
+  {
+    "id": "E4-30",
+    "essence": 4,
+    "order": 30,
+    "text": "Valoro mucho la autenticidad y me cuesta tolerar la hipocresía o la falsedad"
+  },
+  {
+    "id": "E5-01",
+    "essence": 5,
+    "order": 1,
+    "text": "Puedo ver con claridad las cosas y expresarlas con precisión; eso hace que a veces me vean como arrogante"
+  },
+  {
+    "id": "E5-02",
+    "essence": 5,
+    "order": 2,
+    "text": "Me siento identificado con el conocimiento; me gusta mucho leer, estudiar e investigar"
+  },
+  {
+    "id": "E5-03",
+    "essence": 5,
+    "order": 3,
+    "text": "Me siento más cómodo trabajando solo que en equipo, porque así manejo mis propios tiempos y criterios"
+  },
+  {
+    "id": "E5-04",
+    "essence": 5,
+    "order": 4,
+    "text": "Me considero una persona estudiosa y constante cuando algo despierta mi interés"
+  },
+  {
+    "id": "E5-05",
+    "essence": 5,
+    "order": 5,
+    "text": "Suelo tener buena capacidad de síntesis y discernimiento entre diversas ideas"
+  },
+  {
+    "id": "E5-06",
+    "essence": 5,
+    "order": 6,
+    "text": "Necesito mis propios tiempos y espacios a solas para reflexionar y recargarme"
+  },
+  {
+    "id": "E5-07",
+    "essence": 5,
+    "order": 7,
+    "text": "Me suelen decir que tiendo a ser muy racional e intelectual"
+  },
+  {
+    "id": "E5-08",
+    "essence": 5,
+    "order": 8,
+    "text": "Suelo ser una persona muy reservada con mi vida personal"
+  },
+  {
+    "id": "E5-09",
+    "essence": 5,
+    "order": 9,
+    "text": "Si estoy agotado, prefiero cerrarme y guardar energía antes que seguir disponible para otros"
+  },
+  {
+    "id": "E5-10",
+    "essence": 5,
+    "order": 10,
+    "text": "Necesito que respeten mi espacio y mis tiempos para procesar y ordenar lo que pienso"
+  },
+  {
+    "id": "E5-11",
+    "essence": 5,
+    "order": 11,
+    "text": "Suelo discernir con cautela sobre los hechos: observo, analizo y, a veces, lo comunico"
+  },
+  {
+    "id": "E5-12",
+    "essence": 5,
+    "order": 12,
+    "text": "Soy una persona analítica y necesito tener bien claras las cosas antes de comprometerme"
+  },
+  {
+    "id": "E5-13",
+    "essence": 5,
+    "order": 13,
+    "text": "Me cuesta involucrarme en conversaciones sobre temas que no me interesan o que me resultan poco importantes"
+  },
+  {
+    "id": "E5-14",
+    "essence": 5,
+    "order": 14,
+    "text": "Me impacientan las personas que, por comodidad o conveniencia, no buscan informarse ni profundizar"
+  },
+  {
+    "id": "E5-15",
+    "essence": 5,
+    "order": 15,
+    "text": "Me considero bastante introvertido y no me gusta llamar la atención"
+  },
+  {
+    "id": "E5-16",
+    "essence": 5,
+    "order": 16,
+    "text": "Cuido y valoro mucho lo que colecciono o atesoro, en especial mis libros, notas o material de estudio"
+  },
+  {
+    "id": "E5-17",
+    "essence": 5,
+    "order": 17,
+    "text": "A veces me cuesta compartir mi tiempo con personas muy impulsivas o poco racionales"
+  },
+  {
+    "id": "E5-18",
+    "essence": 5,
+    "order": 18,
+    "text": "Pienso que la vida es una oportunidad para entender y aprender lo más posible"
+  },
+  {
+    "id": "E5-19",
+    "essence": 5,
+    "order": 19,
+    "text": "Aprecio mucho a las personas cultas y con profundidad en lo que saben y en cómo lo plantean"
+  },
+  {
+    "id": "E5-20",
+    "essence": 5,
+    "order": 20,
+    "text": "En ocasiones mis conocimientos me han llevado a ser consultado o tomado como referente"
+  },
+  {
+    "id": "E5-21",
+    "essence": 5,
+    "order": 21,
+    "text": "Reconozco que a veces me sumerjo en lo que me interesa y tiendo a aislarme"
+  },
+  {
+    "id": "E5-22",
+    "essence": 5,
+    "order": 22,
+    "text": "Casi nunca me aburro cuando estoy a solas, porque tengo una vida mental muy activa"
+  },
+  {
+    "id": "E5-23",
+    "essence": 5,
+    "order": 23,
+    "text": "Frente a una dificultad, suelo abordarla pensando y analizando las causas y opciones"
+  },
+  {
+    "id": "E5-24",
+    "essence": 5,
+    "order": 24,
+    "text": "Me tomo mi tiempo para decidir; antes necesito analizar y evaluar bien las posibilidades"
+  },
+  {
+    "id": "E5-25",
+    "essence": 5,
+    "order": 25,
+    "text": "Tiendo a ser más un observador distante que alguien que participa activamente de entrada"
+  },
+  {
+    "id": "E5-26",
+    "essence": 5,
+    "order": 26,
+    "text": "Me considero una persona objetiva, curiosa e investigadora por naturaleza"
+  },
+  {
+    "id": "E5-27",
+    "essence": 5,
+    "order": 27,
+    "text": "Valoro mi autonomía y por lo general analizo las cosas por mi cuenta antes de compartirlas con los demás"
+  },
+  {
+    "id": "E5-28",
+    "essence": 5,
+    "order": 28,
+    "text": "Me cuesta sostener pedidos emocionales intensos; prefiero tomar distancia"
+  },
+  {
+    "id": "E5-29",
+    "essence": 5,
+    "order": 29,
+    "text": "Siento una fuerte inclinación a buscar respuestas y entender cómo funcionan las cosas"
+  },
+  {
+    "id": "E5-30",
+    "essence": 5,
+    "order": 30,
+    "text": "Suelo ser reservado con mis sentimientos y emociones y disfruto de estar solo"
+  },
+  {
+    "id": "E6-01",
+    "essence": 6,
+    "order": 1,
+    "text": "La inseguridad a veces me vuelve dubitativo o temeroso"
+  },
+  {
+    "id": "E6-02",
+    "essence": 6,
+    "order": 2,
+    "text": "Me siento más cómodo cuando el trabajo es claro y está bien determinado lo que debo hacer"
+  },
+  {
+    "id": "E6-03",
+    "essence": 6,
+    "order": 3,
+    "text": "A veces dudo de mi valentía y de mis propias capacidades"
+  },
+  {
+    "id": "E6-04",
+    "essence": 6,
+    "order": 4,
+    "text": "La lealtad, la fidelidad y el compromiso son clave para mí"
+  },
+  {
+    "id": "E6-05",
+    "essence": 6,
+    "order": 5,
+    "text": "Pienso mucho las situaciones porque me importa qué dirán si me equivoco"
+  },
+  {
+    "id": "E6-06",
+    "essence": 6,
+    "order": 6,
+    "text": "Siento que muchas veces estoy peleando contra mis propios miedos"
+  },
+  {
+    "id": "E6-07",
+    "essence": 6,
+    "order": 7,
+    "text": "Soy protector y fiel con mi círculo íntimo; suelo desconfiar del resto"
+  },
+  {
+    "id": "E6-08",
+    "essence": 6,
+    "order": 8,
+    "text": "Me pesa mucho la opinión de los demás"
+  },
+  {
+    "id": "E6-09",
+    "essence": 6,
+    "order": 9,
+    "text": "Me cuestan los cambios y la incertidumbre a lo desconocido"
+  },
+  {
+    "id": "E6-10",
+    "essence": 6,
+    "order": 10,
+    "text": "Me cuesta decidir; y cuando decido, me quedo dudando si fue la correcta"
+  },
+  {
+    "id": "E6-11",
+    "essence": 6,
+    "order": 11,
+    "text": "Necesito saber qué se espera de mí para sentirme tranquilo"
+  },
+  {
+    "id": "E6-12",
+    "essence": 6,
+    "order": 12,
+    "text": "Me sorprende que otros no vean los peligros que yo sí veo"
+  },
+  {
+    "id": "E6-13",
+    "essence": 6,
+    "order": 13,
+    "text": "Me importa cumplir con las normas y hacer lo que corresponde"
+  },
+  {
+    "id": "E6-14",
+    "essence": 6,
+    "order": 14,
+    "text": "Prefiero hacer lo que debo en silencio antes que llamar la atención"
+  },
+  {
+    "id": "E6-15",
+    "essence": 6,
+    "order": 15,
+    "text": "Me cuesta reconocer mis virtudes; veo más fácil mis fallas"
+  },
+  {
+    "id": "E6-16",
+    "essence": 6,
+    "order": 16,
+    "text": "Cuando el miedo me toma, todo parece más peligroso y amenazante"
+  },
+  {
+    "id": "E6-17",
+    "essence": 6,
+    "order": 17,
+    "text": "Prefiero ser cauteloso antes que arriesgarme y perder seguridad"
+  },
+  {
+    "id": "E6-18",
+    "essence": 6,
+    "order": 18,
+    "text": "Tener ahorros me da calma y seguridad"
+  },
+  {
+    "id": "E6-19",
+    "essence": 6,
+    "order": 19,
+    "text": "Me cuesta enfrentar discusiones o plantarme frente a otros"
+  },
+  {
+    "id": "E6-20",
+    "essence": 6,
+    "order": 20,
+    "text": "A veces aguanto de más con tal de no poner límites o decir que no"
+  },
+  {
+    "id": "E6-21",
+    "essence": 6,
+    "order": 21,
+    "text": "Suelo ser más de cumplir la autoridad que de desafiarla"
+  },
+  {
+    "id": "E6-22",
+    "essence": 6,
+    "order": 22,
+    "text": "Me considero desconfiado y ansioso"
+  },
+  {
+    "id": "E6-23",
+    "essence": 6,
+    "order": 23,
+    "text": "Me cuesta decir lo que pienso por miedo a cómo me juzguen"
+  },
+  {
+    "id": "E6-24",
+    "essence": 6,
+    "order": 24,
+    "text": "Los cambios me sacan de eje, pero después me acomodo rápido"
+  },
+  {
+    "id": "E6-25",
+    "essence": 6,
+    "order": 25,
+    "text": "Por fuera parezco seguro, pero por dentro tengo mil dudas"
+  },
+  {
+    "id": "E6-26",
+    "essence": 6,
+    "order": 26,
+    "text": "Siento que hay que estar alerta para estar preparado ante cualquier circunstancia que se presente"
+  },
+  {
+    "id": "E6-27",
+    "essence": 6,
+    "order": 27,
+    "text": "A veces el miedo me frena y otras me empuja a actuar"
+  },
+  {
+    "id": "E6-28",
+    "essence": 6,
+    "order": 28,
+    "text": "Después de algo importante, suelo repasar qué habría pasado si hacía otra cosa"
+  },
+  {
+    "id": "E6-29",
+    "essence": 6,
+    "order": 29,
+    "text": "Imagino rápido los peores escenarios cuando está en juego mi seguridad o la de los míos"
+  },
+  {
+    "id": "E6-30",
+    "essence": 6,
+    "order": 30,
+    "text": "Antes de decidir algo grande, necesito consultarlo con alguien de confianza"
+  },
+  {
+    "id": "E7-01",
+    "essence": 7,
+    "order": 1,
+    "text": "Me encanta contar anécdotas divertidas"
+  },
+  {
+    "id": "E7-02",
+    "essence": 7,
+    "order": 2,
+    "text": "Evito la tristeza y el aburrimiento a toda costa; por eso a veces me ven superficial"
+  },
+  {
+    "id": "E7-03",
+    "essence": 7,
+    "order": 3,
+    "text": "Me identifican como alguien gracioso, cercano y entretenido"
+  },
+  {
+    "id": "E7-04",
+    "essence": 7,
+    "order": 4,
+    "text": "Me gusta estar de buen ánimo y disfrutar lo más posible"
+  },
+  {
+    "id": "E7-05",
+    "essence": 7,
+    "order": 5,
+    "text": "Me cuesta enfocarme en una sola cosa; me distraigo fácil"
+  },
+  {
+    "id": "E7-06",
+    "essence": 7,
+    "order": 6,
+    "text": "Me incomodan los compromisos a largo plazo que me atan el futuro"
+  },
+  {
+    "id": "E7-07",
+    "essence": 7,
+    "order": 7,
+    "text": "Soy aventurero y me atraen muchas cosas a la vez"
+  },
+  {
+    "id": "E7-08",
+    "essence": 7,
+    "order": 8,
+    "text": "A veces veo la realidad como me gustaría que sea y me ilusiono rápido"
+  },
+  {
+    "id": "E7-09",
+    "essence": 7,
+    "order": 9,
+    "text": "Soy curioso y bastante cambiante"
+  },
+  {
+    "id": "E7-10",
+    "essence": 7,
+    "order": 10,
+    "text": "Disfruto la vida y contagio a otros para que también la disfruten"
+  },
+  {
+    "id": "E7-11",
+    "essence": 7,
+    "order": 11,
+    "text": "Soy optimista y busco el lado bueno, a veces sin mirar los detalles"
+  },
+  {
+    "id": "E7-12",
+    "essence": 7,
+    "order": 12,
+    "text": "Me gusta levantar el ánimo de la gente"
+  },
+  {
+    "id": "E7-13",
+    "essence": 7,
+    "order": 13,
+    "text": "Me cuesta ahorrar; prefiero darme gustos y pasarla bien"
+  },
+  {
+    "id": "E7-14",
+    "essence": 7,
+    "order": 14,
+    "text": "A veces caigo en excesos porque quiero probar de todo"
+  },
+  {
+    "id": "E7-15",
+    "essence": 7,
+    "order": 15,
+    "text": "Me gusta probar cosas nuevas y salir de lo conocido"
+  },
+  {
+    "id": "E7-16",
+    "essence": 7,
+    "order": 16,
+    "text": "En reuniones suelo destacar por ser el más alegre y entusiasta"
+  },
+  {
+    "id": "E7-17",
+    "essence": 7,
+    "order": 17,
+    "text": "Suelo tapar o correr el foco de lo que me duele"
+  },
+  {
+    "id": "E7-18",
+    "essence": 7,
+    "order": 18,
+    "text": "Me gusta atraer la atención y a veces exagero un poco mis historias"
+  },
+  {
+    "id": "E7-19",
+    "essence": 7,
+    "order": 19,
+    "text": "Tengo un optimismo que suele contagiar a los demás"
+  },
+  {
+    "id": "E7-20",
+    "essence": 7,
+    "order": 20,
+    "text": "A veces actúo como un chico porque me cuesta ponerme límites"
+  },
+  {
+    "id": "E7-21",
+    "essence": 7,
+    "order": 21,
+    "text": "Me adapto bien a distintos ambientes y planes"
+  },
+  {
+    "id": "E7-22",
+    "essence": 7,
+    "order": 22,
+    "text": "Cuando hay problemas o rutina, lleno el día de planes para no pensar"
+  },
+  {
+    "id": "E7-23",
+    "essence": 7,
+    "order": 23,
+    "text": "Soy sociable y me llevo bien con distintos grupos de gente"
+  },
+  {
+    "id": "E7-24",
+    "essence": 7,
+    "order": 24,
+    "text": "Mi inquietud e impulsividad me llevan seguido a dispersarme"
+  },
+  {
+    "id": "E7-25",
+    "essence": 7,
+    "order": 25,
+    "text": "Me cuesta encarar lo que me duele; prefiero dar vuelta la página rápido"
+  },
+  {
+    "id": "E7-26",
+    "essence": 7,
+    "order": 26,
+    "text": "Siempre espero que pase lo mejor"
+  },
+  {
+    "id": "E7-27",
+    "essence": 7,
+    "order": 27,
+    "text": "Me dicen que soy disperso o inconstante porque me aburro rápido"
+  },
+  {
+    "id": "E7-28",
+    "essence": 7,
+    "order": 28,
+    "text": "Para mí la plata está para disfrutar, viajar o compartir con amigos"
+  },
+  {
+    "id": "E7-29",
+    "essence": 7,
+    "order": 29,
+    "text": "Me cuesta cerrar lo que empiezo; suelo dejar cosas colgadas"
+  },
+  {
+    "id": "E7-30",
+    "essence": 7,
+    "order": 30,
+    "text": "Si algo me bajonea, intento armar un plan para distraerme y seguir"
+  },
+  {
+    "id": "E8-01",
+    "essence": 8,
+    "order": 1,
+    "text": "Defiendo a quienes están bajo mi cuidado"
+  },
+  {
+    "id": "E8-02",
+    "essence": 8,
+    "order": 2,
+    "text": "Detecto rápido quién manda o tiene el peso en un grupo"
+  },
+  {
+    "id": "E8-03",
+    "essence": 8,
+    "order": 3,
+    "text": "Para mí las cosas son claras: blanco o negro, no me gustan los grises"
+  },
+  {
+    "id": "E8-04",
+    "essence": 8,
+    "order": 4,
+    "text": "Por mi energía y firmeza, a veces me ven como autoritario"
+  },
+  {
+    "id": "E8-05",
+    "essence": 8,
+    "order": 5,
+    "text": "Puedo hacer frente y luchar cuando hace falta"
+  },
+  {
+    "id": "E8-06",
+    "essence": 8,
+    "order": 6,
+    "text": "Cuando me propongo algo, voy hasta el fondo y casi nada me frena"
+  },
+  {
+    "id": "E8-07",
+    "essence": 8,
+    "order": 7,
+    "text": "No me va bien ser dócil ni acomodarme solo para quedar bien"
+  },
+  {
+    "id": "E8-08",
+    "essence": 8,
+    "order": 8,
+    "text": "Encaro los desafíos de frente; no me paralizan"
+  },
+  {
+    "id": "E8-09",
+    "essence": 8,
+    "order": 9,
+    "text": "Si me provocan, reacciono rápido"
+  },
+  {
+    "id": "E8-10",
+    "essence": 8,
+    "order": 10,
+    "text": "Tengo un temperamento fuerte y vivo las cosas con mucha intensidad"
+  },
+  {
+    "id": "E8-11",
+    "essence": 8,
+    "order": 11,
+    "text": "Suelo hablar fuerte y marcar postura sin vueltas"
+  },
+  {
+    "id": "E8-12",
+    "essence": 8,
+    "order": 12,
+    "text": "Si algo no me gusta, lo digo en el acto"
+  },
+  {
+    "id": "E8-13",
+    "essence": 8,
+    "order": 13,
+    "text": "Cuando me altero, a veces pierdo el freno y exploto"
+  },
+  {
+    "id": "E8-14",
+    "essence": 8,
+    "order": 14,
+    "text": "Me gusta defender a los míos frente a cualquier circunstancia"
+  },
+  {
+    "id": "E8-15",
+    "essence": 8,
+    "order": 15,
+    "text": "He herido a gente cercana por hablar demasiado duro"
+  },
+  {
+    "id": "E8-16",
+    "essence": 8,
+    "order": 16,
+    "text": "En general no me interesa mucho lo que los demás opinen de mí"
+  },
+  {
+    "id": "E8-17",
+    "essence": 8,
+    "order": 17,
+    "text": "Me impacienta que den vueltas o no sigan el rumbo que marqué"
+  },
+  {
+    "id": "E8-18",
+    "essence": 8,
+    "order": 18,
+    "text": "Si veo una injusticia, no me quedo callado y la enfrento"
+  },
+  {
+    "id": "E8-19",
+    "essence": 8,
+    "order": 19,
+    "text": "Soy impulsivo y tengo mucha fuerza para hacer que las cosas pasen"
+  },
+  {
+    "id": "E8-20",
+    "essence": 8,
+    "order": 20,
+    "text": "Me cuesta mucho recibir órdenes y seguir instrucciones de otro"
+  },
+  {
+    "id": "E8-21",
+    "essence": 8,
+    "order": 21,
+    "text": "Me sale natural tomar el mando cuando nadie lo hace"
+  },
+  {
+    "id": "E8-22",
+    "essence": 8,
+    "order": 22,
+    "text": "No me asusta el conflicto; si hace falta discutir, lo hago"
+  },
+  {
+    "id": "E8-23",
+    "essence": 8,
+    "order": 23,
+    "text": "No me incomoda el poder; sé defenderme si me atacan"
+  },
+  {
+    "id": "E8-24",
+    "essence": 8,
+    "order": 24,
+    "text": "Me cuesta tolerar la debilidad o las vueltas en los demás"
+  },
+  {
+    "id": "E8-25",
+    "essence": 8,
+    "order": 25,
+    "text": "Me gusta ser dueño de mis tiempos y de mi vida"
+  },
+  {
+    "id": "E8-26",
+    "essence": 8,
+    "order": 26,
+    "text": "Puedo tener estallidos de bronca fuertes, pero se me pasan rápido"
+  },
+  {
+    "id": "E8-27",
+    "essence": 8,
+    "order": 27,
+    "text": "Me resulta más fácil pedir perdón que permiso"
+  },
+  {
+    "id": "E8-28",
+    "essence": 8,
+    "order": 28,
+    "text": "Muchas veces hay que hacerse valer a la fuerza; si no te haces respetar, te pasan por encima"
+  },
+  {
+    "id": "E8-29",
+    "essence": 8,
+    "order": 29,
+    "text": "Prefiero que me digan las cosas de frente, aunque duelan"
+  },
+  {
+    "id": "E8-30",
+    "essence": 8,
+    "order": 30,
+    "text": "No tolero la traición; a quien me falla, le hago la cruz"
+  },
+  {
+    "id": "E9-01",
+    "essence": 9,
+    "order": 1,
+    "text": "Busco que el clima esté tranquilo para no desgastarme en discusiones"
+  },
+  {
+    "id": "E9-02",
+    "essence": 9,
+    "order": 2,
+    "text": "Intento ser conciliador y me importa que el ambiente esté calmo"
+  },
+  {
+    "id": "E9-03",
+    "essence": 9,
+    "order": 3,
+    "text": "Me cuesta tomar la iniciativa o ponerme al frente de algo"
+  },
+  {
+    "id": "E9-04",
+    "essence": 9,
+    "order": 4,
+    "text": "Si hay un conflicto y no puedo ayudar, prefiero apartarme"
+  },
+  {
+    "id": "E9-05",
+    "essence": 9,
+    "order": 5,
+    "text": "Tardo en actuar y eso a veces impacienta a los demás"
+  },
+  {
+    "id": "E9-06",
+    "essence": 9,
+    "order": 6,
+    "text": "Suelo ser buen mediador; puedo mantenerme neutral en una pelea"
+  },
+  {
+    "id": "E9-07",
+    "essence": 9,
+    "order": 7,
+    "text": "Prefiero una vida tranquila, sin apuros ni estrés"
+  },
+  {
+    "id": "E9-08",
+    "essence": 9,
+    "order": 8,
+    "text": "Frente a un problema, muchas veces espero a ver cómo se acomoda antes de meterme"
+  },
+  {
+    "id": "E9-09",
+    "essence": 9,
+    "order": 9,
+    "text": "Me encanta tener tiempo libre para mí"
+  },
+  {
+    "id": "E9-10",
+    "essence": 9,
+    "order": 10,
+    "text": "Me resulta fácil amoldarme si eso ayuda a que todo fluya"
+  },
+  {
+    "id": "E9-11",
+    "essence": 9,
+    "order": 11,
+    "text": "A veces parezco distante o indiferente, aunque no sea así"
+  },
+  {
+    "id": "E9-12",
+    "essence": 9,
+    "order": 12,
+    "text": "Pienso que la mayoría de la gente se enrosca de más con sus preocupaciones"
+  },
+  {
+    "id": "E9-13",
+    "essence": 9,
+    "order": 13,
+    "text": "Me incomoda que me apuren a opinar o a tomar partido"
+  },
+  {
+    "id": "E9-14",
+    "essence": 9,
+    "order": 14,
+    "text": "Para mí la vida es bastante simple"
+  },
+  {
+    "id": "E9-15",
+    "essence": 9,
+    "order": 15,
+    "text": "Me ven como alguien neutral e imparcial"
+  },
+  {
+    "id": "E9-16",
+    "essence": 9,
+    "order": 16,
+    "text": "Necesito paz y armonía; bajo presión me bloqueo"
+  },
+  {
+    "id": "E9-17",
+    "essence": 9,
+    "order": 17,
+    "text": "No me gusta que me presionen; tengo mi propio ritmo"
+  },
+  {
+    "id": "E9-18",
+    "essence": 9,
+    "order": 18,
+    "text": "No me gusta juzgar ni criticar a los demás"
+  },
+  {
+    "id": "E9-19",
+    "essence": 9,
+    "order": 19,
+    "text": "Tiendo a postergar las tareas que no son urgentes hasta que ya no queda margen de tiempo"
+  },
+  {
+    "id": "E9-20",
+    "essence": 9,
+    "order": 20,
+    "text": "Prefiero sostener lo que ya anda antes que salir a cambiarlo"
+  },
+  {
+    "id": "E9-21",
+    "essence": 9,
+    "order": 21,
+    "text": "Priorizo estar tranquilo, aunque eso me haga ir más despacio"
+  },
+  {
+    "id": "E9-22",
+    "essence": 9,
+    "order": 22,
+    "text": "Pienso que pocas cosas son realmente urgentes en la vida"
+  },
+  {
+    "id": "E9-23",
+    "essence": 9,
+    "order": 23,
+    "text": "Hablo suave; no me gusta levantar la voz"
+  },
+  {
+    "id": "E9-24",
+    "essence": 9,
+    "order": 24,
+    "text": "Para mí la plata sirve para estar tranquilo y no tener líos"
+  },
+  {
+    "id": "E9-25",
+    "essence": 9,
+    "order": 25,
+    "text": "Me cuesta arrancar las cosas y a veces también terminarlas"
+  },
+  {
+    "id": "E9-26",
+    "essence": 9,
+    "order": 26,
+    "text": "Prefiero ceder antes que armar lío"
+  },
+  {
+    "id": "E9-27",
+    "essence": 9,
+    "order": 27,
+    "text": "Rara vez me enojo, pero cuando exploto, me sorprendo hasta yo"
+  },
+  {
+    "id": "E9-28",
+    "essence": 9,
+    "order": 28,
+    "text": "A veces me dicen que minimizo los problemas o espero que se acomoden solos"
+  },
+  {
+    "id": "E9-29",
+    "essence": 9,
+    "order": 29,
+    "text": "Para evitar conflictos, a veces digo lo que el otro quiere oír"
+  },
+  {
+    "id": "E9-30",
+    "essence": 9,
+    "order": 30,
+    "text": "A veces no tengo claro qué priorizo y termino asintiendo por inercia"
+  }
+]

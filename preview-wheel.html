@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Preview rueda</title>
+    <style>
+      body { margin: 0; background: #f1f2f4; font-family: 'Segoe UI', Arial, sans-serif; }
+      .wrap { width: 720px; margin: 0 auto; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap" id="out"></div>
+    <script type="module">
+      import { buildWheel, wheelToPng } from './src/wheel.js';
+
+      // Puntajes del ejemplo que adjuntó el usuario.
+      const scores = {
+        1: { si: 18, total: 30, pct: 60 },
+        2: { si: 23, total: 30, pct: 75 },
+        3: { si: 12, total: 30, pct: 40 },
+        4: { si: 27, total: 30, pct: 90 },
+        5: { si: 17, total: 30, pct: 55 },
+        6: { si: 15, total: 30, pct: 50 },
+        7: { si: 20, total: 30, pct: 65 },
+        8: { si: 21, total: 30, pct: 70 },
+        9: { si: 26, total: 30, pct: 85 }
+      };
+
+      const wheel = buildWheel(scores, [4], { title: 'Resultados del Eneagrama' });
+      document.getElementById('out').append(wheel);
+
+      // Deja el PNG en un <a> visible para poder descargarlo desde la captura si hace falta.
+      wheelToPng(wheel, 2).then((dataUrl) => {
+        const a = document.createElement('a');
+        a.href = dataUrl;
+        a.textContent = 'PNG listo';
+        a.download = 'preview.png';
+        a.id = 'png-link';
+        document.getElementById('out').append(a);
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Preview pantallas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module">
+      import './src/styles.css';
+      import { setState, getState } from './src/state.js';
+      import { renderForm } from './src/views/form.js';
+      import { renderQuiz } from './src/views/quiz.js';
+      import { renderResult } from './src/views/result.js';
+      import { shuffle } from './src/shuffle.js';
+      import questions from './src/data/questions.json';
+
+      const screen = new URLSearchParams(location.search).get('screen') || 'form';
+
+      if (screen !== 'form') {
+        const answers = {};
+        // 270 respuestas de mentira: prioriza la esencia 4 como en el ejemplo.
+        for (const q of questions) {
+          const n = q.essence;
+          const base = { 1: 18, 2: 23, 3: 12, 4: 27, 5: 17, 6: 15, 7: 20, 8: 21, 9: 26 }[n];
+          const idx = questions.filter((x) => x.essence === n).indexOf(q);
+          answers[q.id] = idx < base ? 'si' : 'no';
+        }
+
+        setState({
+          screen,
+          datos: {
+            nombre: 'Ana',
+            apellido: 'Pérez',
+            email: 'ana@ejemplo.com',
+            telefono: '11 5555 1234',
+            fechaNac: '1990-05-12',
+            casado: 'no',
+            consent: true,
+            ref: ''
+          },
+          order: shuffle(questions.map((q) => q.id)),
+          answers,
+          block: Number(new URLSearchParams(location.search).get('block') || 0)
+        });
+      }
+
+      const view = { form: renderForm, quiz: renderQuiz, result: renderResult }[screen] || renderForm;
+      view(document.getElementById('app'));
+    </script>
+  </body>
+</html>
