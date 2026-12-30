@@ -12,11 +12,11 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const git = (args, cwd = root) => execFileSync('git', args, { cwd, stdio: 'inherit' });
 
-// 1) compilar
-const build = spawnSync('npm', ['run', 'build'], {
+// 1) compilar (shell:true para que funcione npm.cmd en Windows)
+const build = spawnSync('npm run build', {
   cwd: root,
   stdio: 'inherit',
-  shell: process.platform === 'win32'
+  shell: true
 });
 if (build.status !== 0) process.exit(build.status ?? 1);
 
