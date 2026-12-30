@@ -14,6 +14,7 @@
     "e2e": "node scripts/e2e.mjs",
     "e2e:send": "node scripts/e2e-send.mjs",
     "shots": "node scripts/shots.mjs",
+    "deploy": "node scripts/deploy-pages.mjs",
     "test": "npm run check && npm run test:gas"
   },
   "devDependencies": {
